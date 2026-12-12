@@ -1,3 +1,3 @@
 # Python-Labs-Notes
-Python Training Material
+Python Training Material<br>
 Author: Jayant Surya
